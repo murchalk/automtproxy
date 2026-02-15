@@ -12,7 +12,7 @@ echo "[*] Проверяем Docker..."
 if ! command -v docker >/dev/null 2>&1; then
   echo "[!] Docker не установлен. Ставим."
   sudo apt install -y docker.io
-  exit 1
+  echo "[*] Docker установлен."
 fi
 
 echo "[*] Проверяем запущен ли Docker daemon..."
@@ -51,7 +51,7 @@ sleep 2
 
 echo ""
 echo "=========================================="
-echo "MTProto Proxy запущен"
+echo "MTProto Proxy запущен. Используйте любую из ссылку для автоконфигурации."
 echo ""
 echo "tg://proxy?server=${IP}&port=${PORT}&secret=${SECRET}"
 echo "https://t.me/proxy?server=${IP}&port=${PORT}&secret=${SECRET}"
